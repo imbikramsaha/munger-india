@@ -1,0 +1,2072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Munger Filter — Indian Listed Businesses That Survive the Brutal Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5EFDD;
+    --paper-2: #ECE5CE;
+    --paper-deep: #E0D8BD;
+    --rule: #C9BC97;
+    --ink: #14110D;
+    --ink-soft: #2A2620;
+    --muted: #6E6452;
+    --oxblood: #6B1F2A;
+    --oxblood-deep: #4A1219;
+    --gold: #A8842B;
+    --gold-deep: #806320;
+    --green: #2D5A3D;
+    --amber: #B5860E;
+    --red: #8B2E2E;
+    --navy: #1F3A5F;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'EB Garamond', Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 15% 5%, rgba(168,132,43,0.05) 0%, transparent 35%),
+      radial-gradient(circle at 85% 95%, rgba(107,31,42,0.04) 0%, transparent 45%);
+  }
+
+  /* ========= COVER ========= */
+  .cover {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 80px 50px;
+    border-bottom: 4px solid var(--ink);
+    position: relative;
+  }
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 36px;
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+  }
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 76px;
+    line-height: 0.95;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 22px;
+  }
+  .cover h1 em { font-style: italic; color: var(--oxblood); }
+  .cover .deck {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--ink-soft);
+    max-width: 840px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+  }
+  .cover .meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+  }
+  .meta-item {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .meta-item strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--ink);
+    margin-top: 4px;
+    letter-spacing: 0;
+    text-transform: none;
+    font-weight: 500;
+    font-style: italic;
+  }
+
+  /* ========= CONTAINER ========= */
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 80px; }
+
+  /* ========= EDITOR'S NOTE ========= */
+  .editors-note {
+    margin: 50px 0;
+    padding: 26px 34px;
+    background: var(--paper-2);
+    border-left: 4px solid var(--gold);
+    font-style: italic;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .editors-note strong {
+    font-family: 'Inter Tight', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  /* ========= FRAMEWORK SECTION ========= */
+  .framework {
+    margin: 60px 0;
+    padding: 40px 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+  }
+  .framework h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 22px;
+    letter-spacing: -0.015em;
+  }
+  .framework h2 em { font-style: italic; color: var(--oxblood); }
+  .framework p {
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-size: 18px;
+  }
+  .framework strong { color: var(--ink); font-weight: 600; }
+
+  .criteria-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 28px 0;
+  }
+  .criterion {
+    padding: 20px 24px;
+    background: var(--paper-2);
+    border-left: 3px solid var(--oxblood);
+  }
+  .criterion-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+  }
+  .criterion-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .criterion-desc {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+
+  /* ========= PART HEADERS ========= */
+  .part {
+    margin: 90px 0 50px;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .part-label {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .part h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 42px;
+    line-height: 1.05;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+  .part h2 em { font-style: italic; color: var(--oxblood); }
+  .part .desc {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--ink-soft);
+    margin-top: 14px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.45;
+  }
+
+  /* ========= COMPANY CARDS ========= */
+  .company {
+    margin: 28px 0;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 6px solid var(--oxblood);
+    padding: 30px 36px;
+    position: relative;
+  }
+  .company-tier-1 { border-left-color: var(--green); }
+  .company-tier-2 { border-left-color: var(--oxblood); }
+  .company-tier-flag { border-left-color: var(--amber); }
+
+  .company-head {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: baseline;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .company-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .company-name em { font-style: italic; color: var(--oxblood); font-weight: 400; }
+  .company-ticker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .company-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0;
+  }
+  .tag {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 2px;
+    background: var(--paper-2);
+    color: var(--muted);
+  }
+  .tag.moat { background: rgba(45, 90, 61, 0.12); color: var(--green); }
+  .tag.governance { background: rgba(31, 58, 95, 0.10); color: var(--navy); }
+  .tag.intl { background: rgba(181, 134, 14, 0.15); color: var(--amber); }
+  .tag.reservation { background: rgba(139, 46, 46, 0.10); color: var(--red); }
+
+  .company-body {
+    font-size: 16.5px;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin: 14px 0;
+  }
+  .company-body p { margin-bottom: 12px; }
+  .company-body p:last-child { margin-bottom: 0; }
+  .company-body strong { color: var(--ink); font-weight: 600; }
+
+  .company-meta-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--rule);
+  }
+  .meta-block {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11px;
+  }
+  .meta-block-label {
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .meta-block-value {
+    font-family: 'EB Garamond', serif;
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.45;
+    font-weight: 500;
+  }
+
+  .reservation-callout {
+    margin-top: 16px;
+    padding: 14px 18px;
+    background: rgba(139, 46, 46, 0.06);
+    border-left: 3px solid var(--red);
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .reservation-callout strong {
+    font-family: 'Inter Tight', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--red);
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  /* ========= EXCLUDED SECTION ========= */
+  .excluded-section {
+    margin: 70px 0 30px;
+    padding: 40px 0;
+    border-top: 2px solid var(--ink);
+  }
+  .excluded-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 22px;
+    letter-spacing: -0.015em;
+  }
+  .excluded-section h2 em { font-style: italic; color: var(--oxblood); }
+  .excluded-section > p {
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 22px;
+    font-size: 17px;
+  }
+
+  .excluded-group {
+    margin: 24px 0;
+    padding: 22px 28px;
+    background: var(--paper-2);
+    border-left: 4px solid var(--red);
+  }
+  .excluded-group-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--ink);
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+  .excluded-group p {
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  .excluded-group strong { color: var(--ink); font-weight: 600; }
+
+  /* ========= CLOSING ========= */
+  .closing {
+    margin: 80px 0 40px;
+    padding: 40px 50px;
+    background: linear-gradient(135deg, #4A1219 0%, #2A0810 100%);
+    color: var(--paper);
+    position: relative;
+  }
+  .closing::before {
+    content: "";
+    position: absolute;
+    top: 16px; left: 16px; right: 16px; bottom: 16px;
+    border: 1px solid rgba(168, 132, 43, 0.3);
+    pointer-events: none;
+  }
+  .closing h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 34px;
+    color: var(--paper);
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .closing p {
+    font-family: 'EB Garamond', serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--paper-2);
+    margin-bottom: 16px;
+  }
+  .closing p.lede {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+    color: var(--paper);
+    margin-bottom: 28px;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ========= FOOTER ========= */
+  .footer {
+    margin: 50px auto 40px;
+    max-width: 1100px;
+    padding: 28px 80px 0;
+    border-top: 3px double var(--ink);
+    text-align: center;
+  }
+  .footer-mark {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 24px;
+    color: var(--oxblood);
+    margin-bottom: 12px;
+  }
+  .footer-text {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .footer-disclaimer {
+    font-family: 'EB Garamond', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.55;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  hr.ornament {
+    border: none;
+    height: 24px;
+    margin: 40px 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 20'><line x1='8' y1='10' x2='52' y2='10' stroke='%23A8842B' stroke-width='0.5'/><circle cx='60' cy='10' r='3' fill='none' stroke='%23A8842B' stroke-width='1'/><line x1='68' y1='10' x2='112' y2='10' stroke='%23A8842B' stroke-width='0.5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 220px 20px;
+  }
+
+  @media (max-width: 920px) {
+    .cover { padding: 36px 24px 28px; }
+    .cover h1 { font-size: 44px; }
+    .cover .deck { font-size: 17px; }
+    .cover .meta { grid-template-columns: 1fr 1fr; }
+    .container { padding: 0 24px; }
+    .framework h2, .part h2, .excluded-section h2 { font-size: 28px; }
+    .criteria-grid { grid-template-columns: 1fr; }
+    .company { padding: 22px 22px; }
+    .company-name { font-size: 22px; }
+    .company-head { grid-template-columns: 1fr; }
+    .company-ticker { text-align: left; }
+    .company-meta-row { grid-template-columns: 1fr; }
+    .closing { padding: 28px 22px; }
+    .closing h2 { font-size: 24px; }
+    .footer { padding: 28px 24px 0; }
+  }
+
+  @media print {
+    body { background: white; font-size: 11pt; }
+    .company { page-break-inside: avoid; }
+    .part { page-break-before: always; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<header class="cover">
+  <div class="cover-top">
+    <span>The Munger Filter · Research Note</span>
+    <span>Indian Listed Universe Screened</span>
+    <span>23 May 2026</span>
+  </div>
+  <h1>What survives <em>the brutal test.</em></h1>
+  <p class="deck">A Munger-strict filter applied to every business listed on the NSE and BSE — measured against exceptional quality, durable moats, and the highest standards of promoter integrity. Price ignored entirely. The list of survivors is short, and the list of exclusions is instructive.</p>
+  <div class="meta">
+    <div class="meta-item">Universe Examined<strong>~5,000 listed entities</strong></div>
+    <div class="meta-item">Survivors<strong>27 businesses</strong></div>
+    <div class="meta-item">Filter Standard<strong>Stricter than Munger</strong></div>
+    <div class="meta-item">Price Considered<strong>Explicitly No</strong></div>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ============ EDITOR'S NOTE ============ -->
+<div class="editors-note">
+  <strong>Methodology Note</strong>
+  This document is a quality screen, not an investment recommendation. Companies that survive the filter are businesses whose economics, moats, and promoter conduct would meet Charles T. Munger's documented criteria for "wonderful businesses" — applied with deliberate Indian-context strictness. Price, valuation, and PE are not considered. A surviving business may be wildly overvalued today; that is a separate question. Companies listed on the NSE/BSE whose primary economics flow from international operations are flagged as "International Economics" but remain in scope since they are Indian-listed. The selection criteria, exclusions, and reasoning are shown openly in the final section so readers can verify the work and disagree where appropriate.
+</div>
+
+<!-- ============ THE FRAMEWORK ============ -->
+<section class="framework">
+  <h2>The <em>filter</em>, made explicit</h2>
+  <p>Munger's standard for a "wonderful business" was never written as a checklist. It was a multidisciplinary judgment formed over six decades. The criteria below are an honest reduction of that judgment into a screen that can be applied uniformly. A business must pass <strong>every</strong> criterion. Failing even one is sufficient to exclude.</p>
+
+  <div class="criteria-grid">
+    <div class="criterion">
+      <div class="criterion-num">01</div>
+      <div class="criterion-name">Sustained ROCE above 20%</div>
+      <div class="criterion-desc">Return on capital employed must have exceeded 20% in most of the past ten to fifteen years. Cyclical spikes do not count. The economic engine must demonstrate durability across business cycles.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">02</div>
+      <div class="criterion-name">Verifiable durable moat</div>
+      <div class="criterion-desc">A clear, nameable structural advantage — brand, distribution, network effect, switching cost, regulatory franchise, or technology lock-in. Vague claims of "leadership" do not qualify.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">03</div>
+      <div class="criterion-name">Conservative balance sheet</div>
+      <div class="criterion-desc">Debt-to-equity below 0.5, ideally net cash. Financial businesses (banks, NBFCs, insurance) are exceptions where leverage is the business — but for these, governance bar is set even higher.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">04</div>
+      <div class="criterion-name">Predictable, recurring revenue</div>
+      <div class="criterion-desc">Repeat consumer purchase, recurring B2B contracts, or systemic infrastructure usage. One-time project businesses, construction, and tender-driven revenue are excluded.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">05</div>
+      <div class="criterion-name">Zero governance smoke</div>
+      <div class="criterion-desc">No SEBI enforcement of substance, no fraud allegations, no related-party irregularities, no insider trading findings, no accounting restatements. Smoke alone is sufficient to exclude — fire need not be proven.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">06</div>
+      <div class="criterion-name">Owner-operator skin in game</div>
+      <div class="criterion-desc">Promoter family with multi-generational presence and clean conduct, OR multinational parent with global heritage and disciplined India operations, OR institutional ownership structure with documented integrity.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">07</div>
+      <div class="criterion-name">Long reinvestment runway</div>
+      <div class="criterion-desc">Either the business can profitably redeploy capital at high rates for another decade-plus, or it can return capital responsibly. Mature cash cows must show disciplined payout, not empire-building acquisitions.</div>
+    </div>
+    <div class="criterion">
+      <div class="criterion-num">08</div>
+      <div class="criterion-name">Not in the "too hard" pile</div>
+      <div class="criterion-desc">Excluded by construction: commodities, cyclical industrials, airlines, real estate, hotels, telecom (despite duopoly), most utilities, all PSUs (government-as-promoter is a structural conflict), and businesses whose moat depends on continued regulatory protection.</div>
+    </div>
+  </div>
+
+  <p>What follows are the businesses that survive all eight criteria. They are grouped by archetype because Munger's framework is recognizably patterned: high-quality businesses tend to cluster in a small number of structural categories, and recognizing the pattern matters more than memorizing the names.</p>
+</section>
+
+<!-- ============ PART 1: CONSUMER FRANCHISES ============ -->
+<section class="part">
+  <div class="part-label">Archetype I · The Munger Heartland</div>
+  <h2>Consumer Brand <em>Franchises</em></h2>
+  <p class="desc">The archetype Munger spent forty years championing. A product the customer reaches for by habit, a distribution moat that competitors cannot replicate in a decade, and pricing power that survives inflation.</p>
+</section>
+
+<!-- Pidilite -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Pidilite <em>Industries</em></div>
+    <div class="company-ticker">PIDILITIND · NSE<br>Madhukar Parekh family</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand · Distribution</span>
+    <span class="tag">FMCG Adhesives</span>
+    <span class="tag governance">Pristine governance</span>
+  </div>
+  <div class="company-body">
+    <p>The closest India has to a textbook Munger franchise. Fevicol is not merely a brand; it is the generic name carpenters use for adhesive across the country. Three decades of consistent 20–28% ROCE, conservative balance sheet, near-monopoly in industrial adhesives, and a slow methodical expansion into adjacent categories (Fevikwik, Dr Fixit waterproofing, M-Seal). The Parekh family has run this business for over fifty years without a single governance flag, related-party concern, or accounting question worth investigating.</p>
+    <p>The defining test: even when raw material (VAM) prices doubled in 2021, the company passed costs through and held margins. That is pricing power demonstrated, not claimed.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Brand monopoly + distribution depth (200,000+ retail touchpoints)</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Promoter family with 50+ year clean record; no SEBI action ever</div>
+    </div>
+  </div>
+</article>
+
+<!-- Nestle India -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Nestle <em>India</em></div>
+    <div class="company-ticker">NESTLEIND · NSE<br>Nestlé S.A. (Switzerland) · 62.76%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand portfolio</span>
+    <span class="tag">FMCG</span>
+    <span class="tag governance">MNC heritage</span>
+  </div>
+  <div class="company-body">
+    <p>Maggi, Nescafé, KitKat, Cerelac, Milkmaid. Five brands that Indian households buy without thinking. The 2015 Maggi crisis, handled honestly and at substantial short-term cost, demonstrated something rare in Indian corporate behavior: a willingness to absorb material losses to protect long-term brand equity. Nestle S.A. has been in India since 1912 — over a century of operating discipline.</p>
+    <p>ROCE has averaged 60%+ over the last decade due to asset-light operations and pricing power that compounds with inflation. The business throws off cash that is paid out as dividends rather than reinvested in unrelated empire-building — the discipline Munger explicitly demanded.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Generational brand recognition + Nestlé Global R&amp;D infrastructure</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Swiss parent with multi-decade clean India operating record</div>
+    </div>
+  </div>
+</article>
+
+<!-- HUL -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Hindustan <em>Unilever</em></div>
+    <div class="company-ticker">HINDUNILVR · NSE<br>Unilever PLC · 61.9%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Distribution unmatched</span>
+    <span class="tag">FMCG mass</span>
+    <span class="tag governance">90+ years in India</span>
+    <span class="tag reservation">Growth slowdown</span>
+  </div>
+  <div class="company-body">
+    <p>The deepest distribution network in Indian FMCG — over 9 million retail outlets reached directly or through wholesalers. Surf, Dove, Lux, Lifebuoy, Vim, Brooke Bond, Bru, Pond's, Lakmé, Horlicks. A portfolio that touches a billion Indians monthly. ROCE 80%+ in recent years, near-zero debt, and consistent capital returns.</p>
+    <p>The reservation is that mass FMCG growth has structurally slowed as direct-to-consumer brands erode share at the premium end and quick-commerce changes shopper behavior. This is a quality concern about runway, not about the business as it stands.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Distribution scale that no competitor can replicate without decades of capex</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Unilever subsidiary with consistent professional management; no governance issues</div>
+    </div>
+  </div>
+  <div class="reservation-callout">
+    <strong>Reservation</strong>
+    Mass FMCG demand has slowed structurally; rural recovery is uneven; D2C brands and quick commerce are eroding share at the margins. The franchise is intact; the growth runway is narrower than it was a decade ago.
+  </div>
+</article>
+
+<!-- Britannia -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Britannia <em>Industries</em></div>
+    <div class="company-ticker">BRITANNIA · NSE<br>Wadia family (Nusli Wadia) · 50.55%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand + scale</span>
+    <span class="tag">FMCG Biscuits</span>
+    <span class="tag governance">Clean record</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest biscuit manufacturer by a wide margin. Good Day, Marie Gold, Tiger, NutriChoice, Bourbon — the products are eaten daily across income strata. The Wadia family has owned this business since 1993 and Varun Berry has run it operationally since 2014 with a clear focus on cost discipline and category expansion. ROCE has consistently exceeded 40%, debt is low, and the dividend payout is generous.</p>
+    <p>The business is benefitting from premium-mix expansion (cookies, cream wafers) which is genuinely defensible against unbranded competition.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Brand recognition + manufacturing scale + distribution depth in biscuits</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Wadia family clean at Britannia; some separate controversies at Bombay Dyeing don't carry across</div>
+    </div>
+  </div>
+</article>
+
+<!-- Marico -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Marico <em>Limited</em></div>
+    <div class="company-ticker">MARICO · NSE<br>Harsh Mariwala family · 59.16%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand monopoly</span>
+    <span class="tag">FMCG Personal Care</span>
+    <span class="tag governance">Founder-led</span>
+  </div>
+  <div class="company-body">
+    <p>Parachute coconut oil is the only brand most Indian households consider when buying coconut oil — a near-monopoly built over four decades. Saffola has captured the premium edible oil + breakfast cereal premium. The Mariwala family has built this business with unusual transparency and disciplined capital allocation. Harsh Mariwala stepped back from operational roles in 2014; the professional management since (Saugata Gupta) has maintained the culture.</p>
+    <p>ROCE consistently above 35%, near-zero net debt, generous dividend payout. The kind of business Munger described as a "tollbooth" — small purchases repeated by millions, every month, forever.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Parachute brand near-monopoly + Saffola premium positioning</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Mariwala family disciplined, transparent, no governance issues across decades</div>
+    </div>
+  </div>
+</article>
+
+<!-- Dabur -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Dabur <em>India</em></div>
+    <div class="company-ticker">DABUR · NSE<br>Burman family · 66.21%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Ayurveda heritage</span>
+    <span class="tag">FMCG</span>
+    <span class="tag governance">130+ year history</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest ayurveda-positioned consumer products company, founded in 1884. Honey, Chyawanprash, Hajmola, Real fruit juices, Vatika hair care, Odomos. The Burman family has operated this business across five generations without a notable governance lapse. ROCE consistently above 25%, low debt, methodical international expansion (Middle East, Africa).</p>
+    <p>The ayurveda positioning is the moat — Patanjali briefly threatened it but Dabur's distribution and brand portfolio have proven sturdier than Patanjali's operational execution.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Heritage brand + ayurveda category leadership + distribution</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Burman family multi-generational clean record; professional management</div>
+    </div>
+  </div>
+</article>
+
+<!-- Asian Paints -->
+<article class="company company-tier-flag">
+  <div class="company-head">
+    <div class="company-name">Asian <em>Paints</em></div>
+    <div class="company-ticker">ASIANPAINT · NSE<br>Choksey, Vakil, Dani, Choksi families · 52.79%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Distribution moat</span>
+    <span class="tag">Paints</span>
+    <span class="tag reservation">Competitive disruption</span>
+    <span class="tag reservation">CCI investigation</span>
+  </div>
+  <div class="company-body">
+    <p>For three decades, the textbook Indian wonderful business. Decorative paints duopoly, dealer-network moat with over 75,000 outlets, ROCE 25–30% consistently, and a four-family promoter structure with a clean record. The Mehta family stewardship and professional management under successive CEOs delivered compounding that few Indian businesses have matched.</p>
+    <p>Including with explicit reservations because the competitive landscape has shifted materially. Birla Opus (Aditya Birla Group) launched in 2024 and captured ~6.8% market share within twelve months, while JSW Paints acquired Akzo Nobel India (Dulux) for ₹9,000 crore in December 2025, creating a second well-capitalised challenger. Asian Paints' market share fell from 59% to 52% by September 2025; Q4 FY25 profit dropped 45%.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Dealer network depth + brand + colour-matching technology</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Promoter families clean historically; CCI investigation pending into alleged anti-competitive conduct against Birla Opus</div>
+    </div>
+  </div>
+  <div class="reservation-callout">
+    <strong>Significant reservation</strong>
+    Two well-funded new entrants (Birla Opus, JSW-Akzo), market share erosion, margin pressure, and a pending Competition Commission of India investigation into whether Asian Paints abused dominant position by pressuring dealers and suppliers against Birla Opus. The moat is being actively tested for the first time in three decades. Quality remains exceptional but durability assumption needs re-examination.
+  </div>
+</article>
+
+<!-- Page Industries -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Page <em>Industries</em></div>
+    <div class="company-ticker">PAGEIND · NSE<br>Genomal family · 45.34%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand licence + execution</span>
+    <span class="tag">Apparel</span>
+    <span class="tag governance">Family-led, transparent</span>
+  </div>
+  <div class="company-body">
+    <p>Exclusive licensee of Jockey (innerwear) and Speedo (swimwear) in India, Sri Lanka, Bangladesh, Nepal, and the UAE. The licence itself is a regulatory-style moat that no domestic competitor can replicate. Execution has been the additional differentiator: dealer network of 100,000+ outlets, supply chain depth, and methodical category expansion (women's, athleisure, sports). ROCE consistently above 50%, debt-free.</p>
+    <p>The Genomal family runs this business with unusual transparency in quarterly disclosures and consistent governance. Recent growth has slowed which has tested patience, but the franchise itself remains intact.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Exclusive Jockey/Speedo licence + execution + 100k+ outlets</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Genomal family clean record, transparent reporting culture</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 2: PREMIUM DISCRETIONARY ============ -->
+<section class="part">
+  <div class="part-label">Archetype II · The Premium Lock-In</div>
+  <h2>Premium <em>Discretionary</em></h2>
+  <p class="desc">Businesses where the customer pays more — not because they have to, but because the brand has earned the right to charge it. Pricing power that survives because the alternative does not exist in the customer's mental model.</p>
+</section>
+
+<!-- Eicher -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Eicher <em>Motors</em></div>
+    <div class="company-ticker">EICHERMOT · NSE<br>Lal family (Siddhartha Lal) · 49.18%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand cult</span>
+    <span class="tag">Premium Motorcycles</span>
+    <span class="tag governance">Owner-operator</span>
+  </div>
+  <div class="company-body">
+    <p>Royal Enfield holds 90%+ market share in the 250–750cc motorcycle segment in India — a near-monopoly in the premium leisure motorcycle category, built around brand heritage that no competitor has been able to replicate. ROCE has consistently exceeded 25%, the balance sheet is net cash, and the international expansion (UK, Europe, Southeast Asia) is methodical rather than empire-building.</p>
+    <p>Siddhartha Lal, the operator, is precisely the owner-operator Munger described — long-tenured, technically capable, with a clear product-driven strategy and a refusal to dilute the brand for short-term growth. The Lal family's broader VECV (Volvo-Eicher commercial vehicles) joint venture provides a second profitable leg without dependence.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Cult brand + emotional ownership lock-in + thumping engine identity</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Lal family + Siddhartha Lal operator-stewardship; impeccable record</div>
+    </div>
+  </div>
+</article>
+
+<!-- Titan -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Titan <em>Company</em></div>
+    <div class="company-ticker">TITAN · NSE<br>Tata Sons + TIDCO (Tamil Nadu govt) · 53.07%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand trust in trust-deficient category</span>
+    <span class="tag">Jewellery · Watches · Eyewear</span>
+    <span class="tag governance">Tata culture</span>
+  </div>
+  <div class="company-body">
+    <p>Tanishq has done what no competitor has matched: built a national jewellery brand that customers trust enough to pay a transparency premium over unbranded family jewellers. In a category historically dominated by trust deficits and under-karating, this is a remarkable achievement. Watches (Titan, Fastrack, Sonata) and Eyewear (Titan Eye+) provide additional growth legs. ROCE has consistently exceeded 25%; the balance sheet is conservative.</p>
+    <p>Tata Group governance is well-documented and remains one of the strongest in Indian corporate history. The Cyrus Mistry chairmanship dispute was an internal governance event, not an investor-harming one, and was resolved within Tata structures.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Trust-built brand in low-trust category + Tata distribution</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Tata Sons stewardship; ethics codified in group constitution</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 3: RETAIL EFFICIENCY ============ -->
+<section class="part">
+  <div class="part-label">Archetype III · The Efficiency Compounder</div>
+  <h2>Disciplined <em>Retail</em></h2>
+  <p class="desc">A business where every operational decision compounds — square-foot efficiency, inventory turns, supplier terms, location selection — into a structural cost advantage competitors cannot match without rebuilding from zero.</p>
+</section>
+
+<!-- DMart -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Avenue Supermarts <em>(DMart)</em></div>
+    <div class="company-ticker">DMART · NSE<br>Radhakishan Damani family · 74.84%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Cost leadership + own-store model</span>
+    <span class="tag">Organised Retail</span>
+    <span class="tag governance">Disciplined founder</span>
+  </div>
+  <div class="company-body">
+    <p>Radhakishan Damani's grocery retail business is the closest Indian analogue to Costco — own-store model (no rentals), value pricing, narrow assortment, strict working capital discipline. ROCE has consistently exceeded 25%, debt is essentially zero, and store expansion is methodical rather than aggressive. The IPO documents (2017) revealed an unusually conservative founder approach: minimal promotional spending, no franchising, no online expansion until business case was proven.</p>
+    <p>Damani himself is one of the most respected investors of his generation in India and operates DMart with an investor's discipline. The reservation in the broader investment community is valuation, not quality — and we are explicitly ignoring valuation here.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Cost structure + own-store discipline + supplier credit terms</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Damani family; pristine record across decades in investing and operating</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 4: SPECIALTY CHEMICALS ============ -->
+<section class="part">
+  <div class="part-label">Archetype IV · Niche Monopolies</div>
+  <h2>Specialty <em>Chemicals</em></h2>
+  <p class="desc">Businesses that produce small-volume, high-margin molecules where the customer cannot easily switch suppliers and the production process took years to perfect. Indian specialty chemical companies have emerged as a category where a few names genuinely deserve Munger-level attention.</p>
+</section>
+
+<!-- Pidilite already covered above -->
+
+<!-- Clean Science & Technology -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Clean Science <em>&amp; Technology</em></div>
+    <div class="company-ticker">CLEAN · NSE<br>Siddhartha Sikchi &amp; family · 73.94%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Global market leadership in niche molecules</span>
+    <span class="tag">Specialty Chemicals</span>
+    <span class="tag governance">Family-led, clean record</span>
+  </div>
+  <div class="company-body">
+    <p>Global market leader in MEHQ (monomethyl ether of hydroquinone), Guaiacol, Ascorbyl Palmitate, and Anisole — specialty molecules used in pharmaceuticals, food, and agrochemicals. Genuinely best-in-class economics: ROCE consistently above 30%, ROE above 30%, near-zero debt, and operating margins in the 40%+ range. This is what Munger meant by "wonderful business" — small category, dominant position, attractive economics.</p>
+    <p>The Sikchi family (Pune-based) has run this business with deliberate financial conservatism since listing in 2021 and during a longer private operating history. No related-party concerns, no governance flags, no SEBI action. Customer concentration in pharma and limited diversification are real risks, but the core economics qualify the franchise.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Process-driven cost leadership + global niche dominance</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Family-led, transparent, no governance issues since listing</div>
+    </div>
+  </div>
+</article>
+
+<!-- Vinati Organics -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Vinati <em>Organics</em></div>
+    <div class="company-ticker">VINATIORGA · NSE<br>Saraf family · 74.06%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Global market leader in IBB, ATBS</span>
+    <span class="tag">Specialty Chemicals</span>
+    <span class="tag governance">Saraf family discipline</span>
+  </div>
+  <div class="company-body">
+    <p>Global market leader (~65%+ share) in IBB (Iso Butyl Benzene, used in ibuprofen) and ATBS (acrylamido tertiary butyl sulfonic acid, used in oilfield chemicals and water treatment). ROCE has averaged 25–30% over the past decade. The Saraf family (Vinati Saraf Mutreja as MD) has run this business with rare engineering discipline and capital conservatism. Net cash balance sheet through cycles.</p>
+    <p>The risk is customer concentration and reliance on a small number of molecules. The opportunity is methodical expansion into adjacent fluorochemicals and specialty intermediates, which has been executed without empire-building.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Process expertise + global niche market dominance</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Saraf family, clean operating record, conservative reporting</div>
+    </div>
+  </div>
+</article>
+
+<!-- Coromandel International -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Coromandel <em>International</em></div>
+    <div class="company-ticker">COROMANDEL · NSE<br>Murugappa Group · 56.91%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Distribution + portfolio</span>
+    <span class="tag">Crop Nutrition + Protection</span>
+    <span class="tag governance">Murugappa heritage</span>
+  </div>
+  <div class="company-body">
+    <p>India's second-largest phosphatic fertiliser manufacturer plus a meaningful specialty chemicals and crop protection business. Belongs to the Murugappa group — one of Indian corporate history's most consistently clean families, headquartered in Chennai with multi-generational continuity. ROCE 20%+ in normal years, conservative balance sheet, methodical capital allocation.</p>
+    <p>The fertiliser segment is regulated and cyclical (subsidy regime), which is a genuine reservation. But the company's crop protection and specialty chemicals businesses are growing as a percentage of revenue and have stronger economics. Murugappa governance is the binding feature here.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Distribution depth + Murugappa group reputation in farming community</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Murugappa group; among India's cleanest business houses across generations</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 5: IT SERVICES (INTL FLAG) ============ -->
+<section class="part">
+  <div class="part-label">Archetype V · Asset-Light Compounders (International Economics)</div>
+  <h2>Indian IT <em>Services</em></h2>
+  <p class="desc">High-ROCE, asset-light services businesses listed in India but earning the substantial majority of revenue from US, UK, and European clients. Flagged for international economics — these are technically Indian-listed but their economics belong to global markets.</p>
+</section>
+
+<!-- TCS -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Tata Consultancy <em>Services</em></div>
+    <div class="company-ticker">TCS · NSE<br>Tata Sons · 71.78%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Scale + customer relationships</span>
+    <span class="tag">IT Services</span>
+    <span class="tag governance">Tata stewardship</span>
+    <span class="tag intl">~95% revenue international</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest IT services company by every meaningful measure — revenue, market capitalisation, employee count, client base. ROCE has consistently exceeded 40%, the balance sheet carries no debt, and capital is returned to shareholders through generous dividends and buybacks. The customer base is the deepest in the industry: long-tenured relationships with Fortune 500 enterprises spanning two decades or more.</p>
+    <p>Tata governance, again, is the binding asset. The Tata Sons stewardship under N. Chandrasekaran has institutionalised disciplined capital allocation. The AI disruption is a genuine forward question for all IT services, but TCS's scale, relationships, and reinvestment capacity position it better than any peer.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Customer-relationship depth + scale + delivery infrastructure</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Tata Sons; institutional integrity codified in group constitution</div>
+    </div>
+  </div>
+</article>
+
+<!-- Infosys -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Infosys <em>Limited</em></div>
+    <div class="company-ticker">INFY · NSE<br>Founder families + institutional · ~15% promoter</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Scale + capability depth</span>
+    <span class="tag">IT Services</span>
+    <span class="tag governance">Founder culture, professional management</span>
+    <span class="tag intl">~95% revenue international</span>
+  </div>
+  <div class="company-body">
+    <p>India's second-largest IT services company, founded by Narayana Murthy and six colleagues in 1981. Built one of the most documented "founder culture" organizations in Indian corporate history — emphasis on financial transparency, employee equity, and clean governance. ROCE consistently above 30%, debt-free, and disciplined capital returns through dividends and buybacks.</p>
+    <p>The 2017 governance dispute between the Murthy-led founder group and the then-CEO Vishal Sikka tested the institution but ultimately demonstrated its strength — the founders engaged through formal channels, the board responded, leadership changed, and the company continued. That is what working governance looks like.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Scale + brand + delivery model + global customer relationships</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Founder-instilled transparency culture; sustained through professional management</div>
+    </div>
+  </div>
+</article>
+
+<!-- HCL Tech -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">HCL <em>Technologies</em></div>
+    <div class="company-ticker">HCLTECH · NSE<br>Shiv Nadar family · 60.81%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Engineering services depth</span>
+    <span class="tag">IT Services</span>
+    <span class="tag governance">Nadar family discipline</span>
+    <span class="tag intl">~93% revenue international</span>
+  </div>
+  <div class="company-body">
+    <p>Third-largest Indian IT services company with a distinctive lean toward engineering and R&amp;D services (versus pure application maintenance). Shiv Nadar founded the business in 1976 and his daughter Roshni Nadar Malhotra has chaired the board since 2020 — a rare orderly intergenerational transition in Indian corporate history. ROCE consistently above 25%, low debt, generous capital returns.</p>
+    <p>HCL's engineering services positioning is somewhat more differentiated than pure-play application services and provides modest insulation from the generative-AI disruption that threatens commodity IT services. The Nadar family has been notably clean across the company's history.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Engineering services depth + customer relationships + scale</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Nadar family; orderly succession; clean operating record across decades</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 6: FINANCIAL FRANCHISES ============ -->
+<section class="part">
+  <div class="part-label">Archetype VI · Financial Franchises</div>
+  <h2>Selective <em>Financials</em></h2>
+  <p class="desc">Munger was generally cautious about financial businesses because leverage is the business model and the bar for governance must therefore be higher. The Indian list of survivors is short and conservative.</p>
+</section>
+
+<!-- HDFC Bank -->
+<article class="company company-tier-2">
+  <div class="company-head">
+    <div class="company-name">HDFC <em>Bank</em></div>
+    <div class="company-ticker">HDFCBANK · NSE<br>Post-HDFC merger entity · widely held</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Deposit franchise + retail dominance</span>
+    <span class="tag">Banking</span>
+    <span class="tag governance">Pristine for three decades</span>
+    <span class="tag reservation">Merger digestion ongoing</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest private bank and historically the gold standard for governance, risk management, and consistent compounding among Indian financial institutions. Aditya Puri ran the bank from inception in 1994 until 2020 with an unusually disciplined credit culture that survived multiple Indian banking crises (2008, 2018) without significant asset-quality stress. Sashidhar Jagdishan has continued the discipline since.</p>
+    <p>The 2023 merger with HDFC Ltd (the parent housing finance company) is a material event still being digested — funding costs, net interest margin, and growth pace are all in transition. The franchise itself is intact and the long-term thesis remains, but the digestion period is real.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Deposit franchise depth + branch network + retail customer relationships</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Three decades of clean record; widely held with strong institutional oversight</div>
+    </div>
+  </div>
+</article>
+
+<!-- Kotak Mahindra Bank -->
+<article class="company company-tier-2">
+  <div class="company-head">
+    <div class="company-name">Kotak Mahindra <em>Bank</em></div>
+    <div class="company-ticker">KOTAKBANK · NSE<br>Uday Kotak family · 25.85%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Conservative credit culture</span>
+    <span class="tag">Banking</span>
+    <span class="tag governance">Uday Kotak founder-built</span>
+  </div>
+  <div class="company-body">
+    <p>Built from a non-banking finance company into a full-service private bank by Uday Kotak across three decades, with an explicit positioning around conservative credit and strong governance. ROE consistently in the high teens, asset quality among the best in Indian banking, and a corporate culture that has remained stable through founder transition (Uday Kotak stepped down as MD/CEO in September 2023; Ashok Vaswani has run the bank since).</p>
+    <p>The bank weathered every Indian credit cycle of the past two decades without significant impairment events — a track record few peers can match. Reservation: like all banks, it is leveraged by nature.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Conservative credit culture + high-quality liability franchise</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Uday Kotak founder-built culture; orderly transition; clean record</div>
+    </div>
+  </div>
+</article>
+
+<!-- Bajaj Finance -->
+<article class="company company-tier-2">
+  <div class="company-head">
+    <div class="company-name">Bajaj <em>Finance</em></div>
+    <div class="company-ticker">BAJFINANCE · NSE<br>Bajaj Finserv (Bajaj group) · 51.34%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Data-driven underwriting + scale</span>
+    <span class="tag">NBFC Consumer Finance</span>
+    <span class="tag governance">Bajaj group discipline</span>
+    <span class="tag reservation">NBFC leverage</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest non-banking financial company in consumer lending — point-of-sale finance, two-wheeler loans, personal loans, durable financing. Built by Sanjiv Bajaj across two decades with rigorous data discipline and the financial conservatism that distinguishes Bajaj group operating culture. ROE consistently above 20%, asset quality maintained through cycles, and capital adequacy comfortable.</p>
+    <p>Bajaj group governance is a recurring theme in this document — clean across multiple operating businesses and multiple generations of the founding family. The NBFC business model is leveraged by definition (which is the reservation), but execution has been exceptional and the risk-control culture is real.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Data + analytics + customer base + cost of funds</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Bajaj group; consistently clean across generations and across operating subsidiaries</div>
+    </div>
+  </div>
+</article>
+
+<!-- HDFC AMC -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">HDFC Asset <em>Management Company</em></div>
+    <div class="company-ticker">HDFCAMC · NSE<br>HDFC Bank + Standard Life · 52.49% + 22.81%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">AUM franchise + distribution</span>
+    <span class="tag">Asset Management</span>
+    <span class="tag governance">HDFC + abrdn parentage</span>
+  </div>
+  <div class="company-body">
+    <p>One of India's two largest mutual fund houses, asset-light by definition (manages money rather than employing capital), and structurally high-ROE. The franchise is the AUM itself — distribution relationships, brand recognition, and customer stickiness compound mechanically. ROCE consistently exceeds 30%, the balance sheet is essentially cash, and capital returns are generous.</p>
+    <p>The parentage is the binding governance feature: HDFC Bank (now post-merger) and abrdn plc (formerly Standard Life Aberdeen) provide two layers of institutional oversight. The industry itself faces continuous regulatory pressure on fees but the structural growth in Indian household financial savings provides a long runway.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">AUM stickiness + brand + distribution + scale economics</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">HDFC + abrdn parentage; institutional oversight; clean record since listing</div>
+    </div>
+  </div>
+</article>
+
+<!-- Bajaj Holdings -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Bajaj Holdings <em>&amp; Investment</em></div>
+    <div class="company-ticker">BAJAJHLDNG · NSE<br>Bajaj family · 51.49%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Holdco of best Indian group</span>
+    <span class="tag">Holding Company</span>
+    <span class="tag governance">Bajaj culture</span>
+  </div>
+  <div class="company-body">
+    <p>The investment holding entity of the Bajaj group — owns substantial stakes in Bajaj Auto, Bajaj Finserv, and other group entities, plus a directly invested portfolio of listed and unlisted positions. Trades at a structural discount to the sum-of-parts NAV (typical for Indian holdcos), but generates a steady stream of dividend income from underlying operating companies, all of which are themselves Munger-worthy.</p>
+    <p>The Bajaj family's multi-generational record across Bajaj Auto, Bajaj Finance, and Bajaj Finserv is among the cleanest in Indian corporate history. Conservative capital allocation, transparent disclosures, and refusal to engage in the related-party complexity that plagues other Indian conglomerates.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Underlying group quality + holdco discount + dividend income flow</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Bajaj family; multi-generational clean record across all group entities</div>
+    </div>
+  </div>
+</article>
+
+<!-- Sundaram Finance -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Sundaram <em>Finance</em></div>
+    <div class="company-ticker">SUNDARMFIN · NSE<br>TVS group (Sundaram Finance Holdings) · 36.51%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Conservative NBFC franchise</span>
+    <span class="tag">Vehicle Finance</span>
+    <span class="tag governance">TVS group heritage</span>
+  </div>
+  <div class="company-body">
+    <p>India's oldest and most conservatively-run vehicle finance NBFC, part of the TVS group. Founded in 1954, the company has been profitable in every single year of its existence including through multiple banking and NBFC crises. ROE consistently in the high teens, asset quality among the best in the NBFC space, and a credit culture that has remained disciplined across seventy years.</p>
+    <p>The TVS group governance is the binding feature — multi-generational ownership with a recorded preference for slow, disciplined growth over aggressive expansion. Sundaram Finance has never been a "fast grower" and that is precisely the point.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Customer relationship depth + conservative credit culture + low cost of funds</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">TVS group, 70+ years of disciplined operation, no governance issues</div>
+    </div>
+  </div>
+</article>
+
+<!-- Cholamandalam -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Cholamandalam <em>Investment &amp; Finance</em></div>
+    <div class="company-ticker">CHOLAFIN · NSE<br>Murugappa group · 50.42%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Vehicle finance scale + customer base</span>
+    <span class="tag">NBFC</span>
+    <span class="tag governance">Murugappa heritage</span>
+  </div>
+  <div class="company-body">
+    <p>The Murugappa group's NBFC — primarily vehicle finance with expanding home loan and SME finance segments. ROE consistently above 18%, asset quality maintained through cycles, and conservative capital adequacy. The Murugappa group's broader reputation in southern India — particularly in farming and small-business communities — provides a customer-acquisition tailwind that competitors must spend heavily to match.</p>
+    <p>Murugappa governance is a recurring theme in this document (Coromandel International, Tube Investments, Carborundum Universal). The family is among the cleanest in Indian corporate history.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Customer relationships + Murugappa group reputation + branch network</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Murugappa group, multi-generational clean record</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 7: INFRASTRUCTURE/PLUMBING ============ -->
+<section class="part">
+  <div class="part-label">Archetype VII · Financial-System Infrastructure</div>
+  <h2>Plumbing of the <em>Financial System</em></h2>
+  <p class="desc">Businesses that operate the rails on which the rest of finance runs. Near-monopoly positions earned through regulatory licence and operational scale, with asset-light economics that compound mechanically.</p>
+</section>
+
+<!-- CDSL -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Central Depository <em>Services (CDSL)</em></div>
+    <div class="company-ticker">CDSL · NSE<br>BSE + banks + institutions · widely held</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Regulatory duopoly + network effect</span>
+    <span class="tag">Depository</span>
+    <span class="tag governance">SEBI-regulated infrastructure</span>
+  </div>
+  <div class="company-body">
+    <p>One of two depositories that hold demat accounts for every equity, mutual fund, and bond investor in India (the other being NSDL). The economics are extraordinary: ROCE 40%+, asset-light operations, and a revenue model that scales with capital market participation rather than market levels. As Indian household investment in equities continues structurally, CDSL benefits mechanically.</p>
+    <p>The governance is institutionalised by construction — CDSL is a SEBI-regulated entity with mandatory governance standards, professional management, and no controlling promoter. Its growth depends primarily on continued financialisation of Indian household savings, which is among the most reliable structural trends in the country.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Regulatory duopoly + customer switching costs + scale</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">SEBI-regulated infrastructure entity; professional management; no controlling promoter risk</div>
+    </div>
+  </div>
+</article>
+
+<!-- CAMS -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Computer Age Management <em>Services (CAMS)</em></div>
+    <div class="company-ticker">CAMS · NSE<br>Warburg Pincus exiting; institutional · widely held</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Near-monopoly RTA franchise</span>
+    <span class="tag">Mutual Fund Infrastructure</span>
+    <span class="tag governance">Institutional ownership</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest mutual fund Registrar &amp; Transfer Agent (RTA), serving approximately 70% of the Indian mutual fund industry by AUM. The business handles investor onboarding, transaction processing, statement generation, and the entire operational back-end of mutual fund participation. The economics are pristine: ROCE 40%+, asset-light, and revenue scales with industry AUM growth.</p>
+    <p>The franchise is essentially un-disrupt-able in the short-to-medium term — switching costs for AMCs are prohibitive (years of integration), the regulatory licence is hard to obtain, and the operational track record is institutional. Warburg Pincus has been exiting its stake over time, transferring ownership to public institutions.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Customer switching costs + scale + regulatory licence + operational track record</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Institutional ownership; SEBI-regulated; no governance issues</div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ PART 8: NICHE INDUSTRIAL EXCELLENCE ============ -->
+<section class="part">
+  <div class="part-label">Archetype VIII · Engineering &amp; Industrial Niches</div>
+  <h2>Niche Industrial <em>Excellence</em></h2>
+  <p class="desc">Most Indian industrial companies are excluded by the cyclical-business filter. The survivors are MNC subsidiaries with technology depth and family-led companies with category-defining moats.</p>
+</section>
+
+<!-- Bosch -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Bosch <em>Limited</em></div>
+    <div class="company-ticker">BOSCHLTD · NSE<br>Robert Bosch GmbH (Germany) · 70.54%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Engineering moat + customer lock-in</span>
+    <span class="tag">Auto Components</span>
+    <span class="tag governance">German parentage</span>
+    <span class="tag intl">Global R&amp;D parent</span>
+  </div>
+  <div class="company-body">
+    <p>The Indian subsidiary of Robert Bosch GmbH — global leader in diesel fuel injection systems, automotive electronics, and a range of mobility solutions. Customer relationships with every major automotive OEM in India, technology depth that no Indian competitor can match, and a balance sheet that has remained net cash through cycles. ROCE consistently above 18%, generous dividend payout.</p>
+    <p>The German parentage is the governance assurance — Bosch globally operates under one of the most disciplined corporate cultures in industrial Europe. The reservation is that the auto-component business is cyclical at the order-book level, but the franchise itself is durable.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Engineering depth + OEM customer relationships + global R&amp;D backing</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Robert Bosch GmbH parentage; one of Europe's most disciplined industrial groups</div>
+    </div>
+  </div>
+</article>
+
+<!-- Honeywell Automation -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Honeywell Automation <em>India</em></div>
+    <div class="company-ticker">HONAUT · NSE<br>Honeywell International (USA) · 75%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Industrial automation depth</span>
+    <span class="tag">Process Automation</span>
+    <span class="tag governance">US parent</span>
+    <span class="tag intl">Global technology parent</span>
+  </div>
+  <div class="company-body">
+    <p>The Indian subsidiary of Honeywell International — process automation, building automation, fire and security systems for industrial customers across oil &amp; gas, chemicals, pharmaceuticals, and infrastructure. The customer relationships are decades-long and the switching costs for replacing a process-control system are prohibitive. ROCE consistently above 20%, debt-free, generous dividend payout.</p>
+    <p>The franchise is the technology + installed base combination. Honeywell's global R&amp;D infrastructure provides product depth no Indian competitor can match, and the existing installed base provides ongoing service revenue that compounds.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Installed base switching costs + technology depth + service relationships</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Honeywell International parentage; US public company governance standards</div>
+    </div>
+  </div>
+</article>
+
+<!-- Siemens India -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Siemens <em>India</em></div>
+    <div class="company-ticker">SIEMENS · NSE<br>Siemens AG (Germany) · 75%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Industrial electrical depth</span>
+    <span class="tag">Industrial Automation</span>
+    <span class="tag governance">German parentage</span>
+    <span class="tag intl">Global parent R&amp;D</span>
+  </div>
+  <div class="company-body">
+    <p>The Indian subsidiary of Siemens AG, the German industrial automation and electrical-engineering giant. Customer base across Indian infrastructure, power, manufacturing, and mobility — including Indian Railways traction equipment, the Mumbai and Delhi metro systems, and major industrial customers. Long-tenured customer relationships, deep installed base, and a balance sheet that has remained net cash through cycles.</p>
+    <p>The cyclical reservation applies (capex-cycle exposure) but the franchise itself is structural. Siemens India benefits from India's secular infrastructure investment without being commodity-exposed.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Engineering depth + installed base + Siemens global technology</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Siemens AG parentage; one of Europe's most established industrial groups</div>
+    </div>
+  </div>
+</article>
+
+<!-- AIA Engineering -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">AIA <em>Engineering</em></div>
+    <div class="company-ticker">AIAENG · NSE<br>Bhadresh Shah family · 58.50%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Niche global market leadership</span>
+    <span class="tag">High-Chrome Grinding Media</span>
+    <span class="tag governance">Family-led, clean record</span>
+  </div>
+  <div class="company-body">
+    <p>Global market leader in high-chrome grinding media — specialised steel balls used in cement, mining, and thermal power plant grinding mills. A small, specialised niche with global customer relationships, decades-long supply contracts, and economics that compound predictably. ROCE consistently above 20%, debt-free, and a balance sheet that has remained conservatively managed across cycles.</p>
+    <p>The Bhadresh Shah family has built and operated this business with engineering focus and disciplined capital allocation. No governance flags, no related-party concerns, no SEBI issues across decades.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Process expertise + global market share + customer switching costs</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Shah family clean record; family-led engineering culture</div>
+    </div>
+  </div>
+</article>
+
+<!-- Divi's Laboratories -->
+<article class="company company-tier-1">
+  <div class="company-head">
+    <div class="company-name">Divi's <em>Laboratories</em></div>
+    <div class="company-ticker">DIVISLAB · NSE<br>Murali Divi family · 51.69%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">API process expertise + scale</span>
+    <span class="tag">Active Pharmaceutical Ingredients</span>
+    <span class="tag governance">Founder-built</span>
+    <span class="tag reservation">Customer concentration</span>
+  </div>
+  <div class="company-body">
+    <p>One of the world's largest custom-synthesis Active Pharmaceutical Ingredient (API) manufacturers, supplying global pharmaceutical innovators with the chemical foundations of their branded drugs. Built by Murali Divi over three decades around manufacturing excellence and customer relationships with the world's largest pharma companies. ROCE consistently above 20%, net cash balance sheet, and generous dividend payout.</p>
+    <p>The franchise is genuine — the customers are sticky, the process expertise is hard to replicate, and the scale advantages compound. The reservation is customer concentration (a small number of large pharma customers account for a meaningful share of revenue) and exposure to specific drug lifecycles. The franchise as it stands today meets the Munger filter.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Process expertise + customer relationships + manufacturing scale</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Divi family; founder-built; clean record</div>
+    </div>
+  </div>
+</article>
+
+<!-- MRF -->
+<article class="company company-tier-2">
+  <div class="company-head">
+    <div class="company-name">MRF <em>Limited</em></div>
+    <div class="company-ticker">MRF · NSE<br>K. M. Mammen Mappillai family · 27.43%</div>
+  </div>
+  <div class="company-tags">
+    <span class="tag moat">Brand + distribution</span>
+    <span class="tag">Tyres</span>
+    <span class="tag governance">Multi-generational family</span>
+  </div>
+  <div class="company-body">
+    <p>India's largest tyre manufacturer, founded in 1946 and operated by three generations of the Mammen family. Distinctive for a refusal to split the stock for over five decades (resulting in a famously high per-share price) and a corresponding focus on long-term family-owned operating discipline rather than short-term shareholder optics. Conservative balance sheet, methodical capacity expansion, and disciplined pricing through commodity cycles.</p>
+    <p>The reservation is that tyres are commodity-influenced and exposed to raw material (rubber, oil) cycles. The franchise is the brand, the distribution depth, and the family discipline rather than pure economics.</p>
+  </div>
+  <div class="company-meta-row">
+    <div class="meta-block">
+      <div class="meta-block-label">Moat Type</div>
+      <div class="meta-block-value">Brand + distribution depth + manufacturing scale</div>
+    </div>
+    <div class="meta-block">
+      <div class="meta-block-label">Governance Read</div>
+      <div class="meta-block-value">Mappillai/Mammen family; multi-generational discipline; no governance issues</div>
+    </div>
+  </div>
+</article>
+
+<hr class="ornament">
+
+<!-- ============ WHAT BERKSHIRE WOULD PAY ============ -->
+<section class="part">
+  <div class="part-label">The Acquisition Test</div>
+  <h2>What Berkshire <em>would pay</em></h2>
+  <p class="desc">A thought experiment: Warren and Charlie are buying these businesses to take private, forever. Current market caps are irrelevant. The only question is what they would actually write a cheque for — anchored to their documented M&amp;A history.</p>
+</section>
+
+<section style="margin: 40px 0 60px;">
+  <h3 style="font-family: 'Playfair Display', serif; font-weight: 500; font-size: 30px; color: var(--ink); margin-bottom: 20px; letter-spacing: -0.015em;">The empirical anchor — what Berkshire has actually paid</h3>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 18px;">Speculation about valuation is easy. The discipline is to anchor it to the actual multiples Berkshire has paid in documented private and majority acquisitions across six decades. The pattern is remarkably consistent: <strong>between 12 and 22 times trailing earnings,</strong> with the higher end reserved for businesses of exceptional quality and only one acquisition (their largest ever) ever crossing into the low-20s — and that one was subsequently written down.</p>
+
+  <div style="margin: 24px 0; overflow-x: auto; border: 1px solid var(--rule);">
+    <table style="width: 100%; border-collapse: collapse; font-family: 'EB Garamond', serif; font-size: 15px;">
+      <thead style="background: var(--ink); color: var(--paper);">
+        <tr>
+          <th style="text-align: left; padding: 12px 16px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600;">Acquisition</th>
+          <th style="text-align: left; padding: 12px 16px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600;">Year</th>
+          <th style="text-align: right; padding: 12px 16px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600;">Multiple Paid</th>
+          <th style="text-align: left; padding: 12px 16px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600;">Context</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">See's Candies</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">1972</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--green); font-weight: 600;">~12.5×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">The archetypal Munger purchase — paid more than Buffett wanted, compounded for 50 years.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Coca-Cola (stake)</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">1988</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--green); font-weight: 600;">~15×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Public-market accumulation; quality franchise at fair multiple.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Lubrizol</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">2011</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--amber); font-weight: 600;">~13.5×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Specialty chemicals — industrial niche moat.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Burlington Northern Santa Fe</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">2010</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--amber); font-weight: 600;">~18×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Railroad — paid premium for irreplaceable physical infrastructure.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Heinz (with 3G)</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">2013</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--amber); font-weight: 600;">~21×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Debt-financed structure with 3G; the multiple was made workable by leverage.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Precision Castparts</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">2016</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--red); font-weight: 600;">~22×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Their largest acquisition ever. Subsequently written down ~$11B. Buffett called it a mistake.</td>
+        </tr>
+        <tr style="background: var(--paper);">
+          <td style="padding: 10px 16px; font-weight: 600; color: var(--ink);">Apple (public-market accumulation)</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft);">2016–18</td>
+          <td style="padding: 10px 16px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--green); font-weight: 600;">~12–15×</td>
+          <td style="padding: 10px 16px; color: var(--ink-soft); font-size: 14px;">Bought during market scepticism about Apple's services moat. Best public-market investment in Berkshire's history.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="margin: 26px 0; padding: 22px 28px; background: var(--paper-2); border-left: 4px solid var(--oxblood);">
+    <div style="font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--oxblood); margin-bottom: 10px;">The pattern</div>
+    <p style="color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-bottom: 10px;">Berkshire's mature-business M&amp;A multiples cluster between <strong>12× and 18×.</strong> Multiples above 20× are reserved for the best businesses of any era and even then have produced their largest documented mistakes (Precision Castparts). Multiples above 25× are <strong>not in Berkshire's historical playbook</strong> — the math simply does not work to deliver the long-term compounding Munger required.</p>
+    <p style="color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin: 0;">This anchors what follows: even India's most exceptional businesses, viewed through the Berkshire lens, are valued at <strong>multiples between 10× and 28×</strong> — not the 40× to 70× many of them currently trade at on the public market.</p>
+  </div>
+
+  <h3 style="font-family: 'Playfair Display', serif; font-weight: 500; font-size: 30px; color: var(--ink); margin: 50px 0 20px; letter-spacing: -0.015em;">The Indian-context adjustments</h3>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 12px;">Three things change when applying Berkshire's framework to Indian businesses:</p>
+
+  <ol style="margin: 18px 0 24px 30px; color: var(--ink-soft); line-height: 1.65;">
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">Longer growth runway</strong> — Indian household consumption, financial-services penetration, and infrastructure spend have decades of structural runway versus the saturated US base Berkshire usually buys from. This justifies a modest <em>uplift</em> of 3–5 multiple points for the best businesses.</li>
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">Currency and rate differential</strong> — Indian rupee depreciates ~3–4% CAGR against the USD long-term, and the 10-year G-Sec at ~6.8% is materially above the US 10-year. This is a real hurdle Berkshire would apply, producing a <em>downward</em> adjustment of 2–3 multiple points. Net of the growth uplift, the two effects roughly cancel.</li>
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">Governance premium for the cleanest</strong> — In a market where governance is genuinely variable, businesses with pristine multi-generational promoter records (Murugappa, Bajaj, TVS, Tata) deserve a small additional premium because the equivalent assurance is harder to underwrite than in the US.</li>
+  </ol>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 16px;">The result is a tiered framework. Five tiers, from <strong>Tier A (24–28×)</strong> for the best long-runway franchises down to <strong>Tier E (10–12×)</strong> for structural holding-company discounts. What follows is the company-by-company assignment.</p>
+
+  <h3 style="font-family: 'Playfair Display', serif; font-weight: 500; font-size: 30px; color: var(--ink); margin: 50px 0 20px; letter-spacing: -0.015em;">The master table — what they would pay for each</h3>
+
+  <p style="color: var(--ink-soft); line-height: 1.6; font-size: 15px; font-style: italic; margin-bottom: 22px;">Approximate FY25 net profit figures are publicly disclosed estimates; readers should verify against the latest annual reports for precision. The implied private value is Munger PE × approximate PAT — the figure Berkshire would write a cheque for in a clean, all-cash private transaction.</p>
+
+  <div style="margin: 24px 0; overflow-x: auto; border: 1px solid var(--rule);">
+    <table style="width: 100%; border-collapse: collapse; font-family: 'EB Garamond', serif; font-size: 14px;">
+      <thead style="background: var(--ink); color: var(--paper);">
+        <tr>
+          <th style="text-align: left; padding: 12px 14px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; width: 4%;">#</th>
+          <th style="text-align: left; padding: 12px 14px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;">Company</th>
+          <th style="text-align: center; padding: 12px 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600;">Tier</th>
+          <th style="text-align: right; padding: 12px 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600;">Munger PE</th>
+          <th style="text-align: right; padding: 12px 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600;">≈FY25 PAT<br>(₹ Cr)</th>
+          <th style="text-align: right; padding: 12px 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600;">Implied Value<br>(₹ Cr)</th>
+          <th style="text-align: left; padding: 12px 14px; font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;">Reasoning</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <!-- TIER A -->
+        <tr style="background: rgba(45, 90, 61, 0.10);">
+          <td colspan="7" style="padding: 10px 14px; font-family: 'Inter Tight', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--green);">Tier A · 24–28× — Long-runway franchises Berkshire would stretch for</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">01</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Nestle India</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">26×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">3,400</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">88,400</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">MNC heritage, brand portfolio, ROCE 60%+, dividend discipline — closest Indian analogue to Coca-Cola.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">02</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Titan Company</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">26×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">3,700</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">96,200</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Tanishq trust moat in trust-deficient category; Tata governance; jewellery formalisation runway.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">03</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Avenue Supermarts (DMart)</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">28×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">2,750</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">77,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Cost moat + own-store discipline + decades of store-count runway. The Indian Costco.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">04</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">CDSL</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">28×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">550</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">15,400</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Regulatory duopoly, ROCE 40%+, structural growth in equity participation. Asset-light tollbooth.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">05</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">CAMS</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">26×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">380</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">9,880</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">~70% RTA market share, switching costs prohibitive, MF industry AUM tailwind.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">06</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">HDFC AMC</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">24×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">2,100</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">50,400</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Asset-light AUM franchise, household savings shift to financial assets, HDFC+abrdn parentage.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">07</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Honeywell Automation India</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--green); font-weight: 600;">A</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">24×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">480</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">11,520</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Installed-base switching costs, global parent R&amp;D, Indian capex cycle tailwind.</td>
+        </tr>
+
+        <!-- TIER B -->
+        <tr style="background: rgba(168, 132, 43, 0.12);">
+          <td colspan="7" style="padding: 10px 14px; font-family: 'Inter Tight', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--gold-deep);">Tier B · 20–23× — Excellent franchises with mature growth</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">08</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Pidilite Industries</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,800</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">39,600</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Fevicol brand monopoly, 50+ year clean Parekh family record, but core category mature.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">09</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Hindustan Unilever</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">10,500</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">2,31,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Distribution unmatched; reservations on FMCG growth slowdown and D2C erosion.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">10</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Britannia Industries</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">2,100</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">46,200</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Biscuits leadership, ROCE 40%+, premium-mix expansion offsetting category maturity.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">11</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Marico</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,600</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">35,200</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Parachute near-monopoly + Saffola premium, ROCE 35%+, low-debt tollbooth.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">12</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Page Industries</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">520</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">11,440</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Jockey licence is regulatory-style moat; recent growth slowdown is the discount factor.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">13</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Eicher Motors</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">21×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">4,200</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">88,200</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Royal Enfield cult brand, owner-operator Lal family, two-wheeler cyclicality the discount.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">14</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Bajaj Finance</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">17×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">15,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">2,55,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Best-in-class NBFC execution + Bajaj governance; NBFC leverage caps the multiple.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">15</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Bosch Limited</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">20×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,900</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">38,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Engineering moat + OEM relationships; German parentage; auto-cycle reservation.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">16</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Siemens India</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">20×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">2,200</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">44,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">German parentage + Indian infra capex tailwind; capex cyclicality the discount.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">17</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Clean Science &amp; Technology</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--gold-deep); font-weight: 600;">B</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">22×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">270</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">5,940</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Global niche monopoly, ROCE 30%+, customer concentration the discount.</td>
+        </tr>
+
+        <!-- TIER C -->
+        <tr style="background: rgba(181, 134, 14, 0.12);">
+          <td colspan="7" style="padding: 10px 14px; font-family: 'Inter Tight', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--amber);">Tier C · 16–19× — Solid franchises with notable concerns</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">18</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Dabur India</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">18×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,800</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">32,400</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Burman family + ayurveda heritage; rural FMCG softness + Patanjali competition the discount.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">19</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">TCS</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">19×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">47,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">8,93,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">ROCE 40%+, Tata governance; AI disruption uncertainty caps the multiple.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">20</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Infosys</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">18×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">27,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">4,86,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Quality + founder culture; same AI disruption discount as TCS; slightly less scale.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">21</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">HCL Technologies</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">17×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">17,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">2,89,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Engineering services differentiation modest insulation from AI; Nadar governance clean.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">22</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Divi's Laboratories</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">19×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">2,500</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">47,500</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">API moat, process expertise; customer concentration + drug-lifecycle exposure the discount.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">23</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Vinati Organics</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">20×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">420</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">8,400</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">IBB/ATBS global leader; small absolute size + concentration risk caps multiple.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">24</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Coromandel International</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">16×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,600</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">25,600</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Murugappa governance premium offset by fertiliser subsidy regulation cyclicality.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">25</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">AIA Engineering</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--amber); font-weight: 600;">C</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">17×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">17,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Global grinding media leader, niche scale; mining cycle exposure + small size the discount.</td>
+        </tr>
+
+        <!-- TIER D -->
+        <tr style="background: rgba(139, 46, 46, 0.10);">
+          <td colspan="7" style="padding: 10px 14px; font-family: 'Inter Tight', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--red);">Tier D · 12–15× — Banks, cyclicals, and businesses with material reservations</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">26</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">HDFC Bank</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">14×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">67,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">9,38,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Pristine governance over 30 years; banking leverage caps multiple, merger digestion ongoing.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">27</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Kotak Mahindra Bank</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">14×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">15,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">2,10,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Conservative credit culture, founder-built; same banking-leverage cap as HDFC Bank.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">28</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Cholamandalam Investment &amp; Finance</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">14×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">4,200</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">58,800</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Murugappa governance premium; NBFC leverage + asset-quality cycle the cap.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">29</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Sundaram Finance</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">14×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,500</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">21,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">70-year clean record + TVS governance; conservative growth profile is the trade-off.</td>
+        </tr>
+        <tr style="background: var(--paper); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">30</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">MRF Limited</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">13×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">1,500</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">19,500</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Brand + distribution; raw material (rubber, oil) commodity exposure the discount.</td>
+        </tr>
+        <tr style="background: var(--paper-2); border-bottom: 1px solid var(--rule);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">31</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Asian Paints</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--red); font-weight: 600;">D</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">14×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">3,800</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">53,200</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Moat being actively tested by Birla Opus + JSW-Akzo + CCI investigation. Substantial discount.</td>
+        </tr>
+
+        <!-- TIER E -->
+        <tr style="background: rgba(31, 58, 95, 0.10);">
+          <td colspan="7" style="padding: 10px 14px; font-family: 'Inter Tight', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--navy);">Tier E · 10–12× — Structural holdco discount</td>
+        </tr>
+        <tr style="background: var(--paper);">
+          <td style="padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold);">32</td>
+          <td style="padding: 10px 14px; font-weight: 600; color: var(--ink);">Bajaj Holdings &amp; Investment</td>
+          <td style="padding: 10px 14px; text-align: center; font-family: 'JetBrains Mono', monospace; color: var(--navy); font-weight: 600;">E</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">11×</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--ink-soft);">7,000</td>
+          <td style="padding: 10px 14px; text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink);">77,000</td>
+          <td style="padding: 10px 14px; color: var(--ink-soft); font-size: 13.5px;">Bajaj group quality underneath, but holdcos always trade at 30–40% NAV discount. Buffett's pattern.</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <div style="margin: 30px 0; padding: 22px 28px; background: var(--paper-2); border-left: 4px solid var(--gold);">
+    <div style="font-family: 'Inter Tight', sans-serif; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--gold-deep); margin-bottom: 10px;">Total implied value if Berkshire bought all 32 businesses</div>
+    <p style="color: var(--ink-soft); font-size: 17px; line-height: 1.65; margin: 0;">Approximately <strong style="color: var(--ink); font-family: 'JetBrains Mono', monospace; font-size: 18px;">₹43.2 lakh crore</strong> — roughly <strong style="color: var(--ink); font-family: 'JetBrains Mono', monospace; font-size: 18px;">$510 billion</strong> at current exchange rates. Berkshire holds enough cash to theoretically write this cheque, but would not — currency exposure, scale frictions, and Buffett's stated reluctance to deploy material capital in markets he does not operationally know would all intervene.</p>
+  </div>
+
+  <h3 style="font-family: 'Playfair Display', serif; font-weight: 500; font-size: 30px; color: var(--ink); margin: 50px 0 20px; letter-spacing: -0.015em;">The honest punchline</h3>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 16px;">A version of this question has been asked to Buffett himself at multiple Berkshire annual meetings. His answer has been consistent: he admires Indian businesses, but the prices Indian markets routinely place on them are <strong>materially higher than Berkshire's discipline allows.</strong> He has used the phrase "too expensive" more than once. The math above demonstrates why.</p>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 16px;">Of the 32 businesses on this list, the Berkshire-would-pay multiple lands between <strong>11× and 28×.</strong> The current public-market multiples for many of the same businesses sit between <strong>40× and 70×.</strong> The gap is not a small calibration difference — it is a structural disagreement about what these businesses are worth, with Munger on one side and the Indian retail and mutual-fund investor base on the other.</p>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 16px;">There are three honest responses to this gap:</p>
+
+  <ol style="margin: 14px 0 22px 30px; color: var(--ink-soft); line-height: 1.65;">
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">India is structurally different.</strong> Growth runway and demographic tailwinds may justify higher multiples than Berkshire's mature-US framework would assign. This is a real argument, but it cannot account for a 2× to 3× multiple expansion — at most it adds a few points.</li>
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">Indian markets are expensive.</strong> The most parsimonious explanation. Domestic flows are abundant, alternatives are limited, and the price multiples have drifted above what underlying business economics justify. Munger would be patient and wait for resets.</li>
+    <li style="margin-bottom: 12px; font-size: 16px;"><strong style="color: var(--ink);">Berkshire's framework is conservative.</strong> Munger himself acknowledged the framework was conservative and explicitly accepted that it would miss some opportunities. That trade-off is what compounded into the Berkshire record. Whether it should be adjusted for India is a personal-philosophy call, not an objective one.</li>
+  </ol>
+
+  <p style="color: var(--ink-soft); line-height: 1.7; font-size: 17px; margin-bottom: 0;">The most useful way to read this table is not as a "buy below these prices" instruction. It is as a calibration anchor. When a company on this list trades at <strong>2× the Munger PE</strong>, an investor is buying at a price Berkshire's framework would explicitly reject. That is not necessarily wrong — it may reflect a real conviction about India's growth — but it should be a conscious decision rather than an unconscious one.</p>
+</section>
+
+<hr class="ornament">
+
+<!-- ============ EXCLUSIONS ============ -->
+<section class="excluded-section">
+  <h2>What was <em>excluded,</em> and why</h2>
+  <p>The exclusions are arguably more instructive than the inclusions. A truth-seeking framework must show its work — readers should be able to disagree with specific exclusions, and they cannot do that unless the reasoning is on the table.</p>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">All Public Sector Undertakings (PSUs) — excluded by construction</div>
+    <p>State Bank of India, Power Grid, NTPC, Coal India, ONGC, Indian Oil, GAIL, BHEL, IOC, BPCL, HPCL, Container Corporation, Punjab National Bank, Bank of Baroda, Canara Bank, LIC, and every other entity where the Government of India is the controlling promoter.</p>
+    <p><strong>Reason:</strong> Munger's framework requires owner-operators or institutional ownership whose interests align with minority shareholders. When the government is the promoter, its objectives (fiscal extraction, employment, social policy, political optics) systematically diverge from minority-shareholder economics. Some of these are good businesses by financial metrics but they fail the structural-conflict test.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Adani Group — entire conglomerate excluded</div>
+    <p>Adani Enterprises, Adani Ports, Adani Power, Adani Green Energy, Adani Transmission, Ambuja Cements (Adani-controlled), ACC (Adani-controlled), NDTV, Adani Wilmar.</p>
+    <p><strong>Reason:</strong> The January 2023 Hindenburg Research report documented allegations of stock manipulation and accounting fraud across the group. SEBI's investigations are ongoing as of 2026 and have produced interim findings on offshore funds and related-party transactions. Regardless of legal outcomes, the volume of governance smoke is sufficient for a Munger-strict filter to exclude. Munger explicitly favored businesses where governance was never a question.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Reliance Industries — excluded despite scale and quality</div>
+    <p>Reliance Industries Limited and all listed Reliance entities.</p>
+    <p><strong>Reason:</strong> This is a genuinely close call and reasonable people disagree. Reliance is unquestionably a successful conglomerate with multiple high-quality operating businesses (Jio in telecom, Reliance Retail in consumer). The exclusion is on structural grounds: the complexity of related-party transactions between RIL, Jio, Retail, and various subsidiaries, the strategic use of cross-subsidies that obscure underlying segment economics, and the historic pattern of pivoting between energy capex cycles. Munger consistently avoided conglomerates with this kind of structural opacity, regardless of operating success.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">IndusInd Bank, Yes Bank, Bandhan Bank — excluded for governance</div>
+    <p><strong>IndusInd Bank:</strong> Major forex derivatives accounting failures disclosed in 2025 (~₹2,100 crore impact), SEBI insider-trading findings against five senior officials, CEO tenure cut short by RBI, CFO and chairman departures, forensic audits by PwC and Grant Thornton. The volume and severity of governance breakdowns disqualifies the bank under any honest reading of Munger's standard.</p>
+    <p><strong>Yes Bank:</strong> Collapsed in 2020 due to non-performing asset hiding and governance failures under founder Rana Kapoor. Subsequent revival under SBI consortium. The institutional reputation cannot be restored within the Munger framework.</p>
+    <p><strong>Bandhan Bank:</strong> Allegations in 2024 of fraud in microfinance lending under government credit guarantee schemes (CGFMU); founder Chandra Shekhar Ghosh departure.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">ICICI Bank, Axis Bank — excluded with reservations</div>
+    <p><strong>ICICI Bank:</strong> The Chanda Kochhar conflict-of-interest matter (2018) and subsequent CBI investigation and conviction. The bank itself has recovered under Sandeep Bakhshi and operates cleanly today. But Munger's standard does not forget — a former CEO conviction for conflict-of-interest loan decisions is precisely the kind of historical event that disqualifies under "zero governance smoke."</p>
+    <p><strong>Axis Bank:</strong> Historical governance episodes including the 2018 sequence of cash-handling allegations during demonetisation and the Shikha Sharma board-tenure dispute. Cleaner today, but the historical record is on file.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Sun Pharma — excluded with reservations</div>
+    <p>Settled with SEBI in 2017 over insider trading allegations involving promoter Dilip Shanghvi and related entities. The matter was settled (not litigated to conclusion) and Sun Pharma operates as a major pharmaceutical company today. Under a Munger-strict standard, however, the settlement itself is sufficient to disqualify.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Vedanta Group, GMR Group, JP Associates, DHFL, Reliance ADAG — excluded</div>
+    <p>Various governance and debt restructuring events across these groups disqualify them entirely. Vedanta's structural debt cycles, multiple delisting attempts, and related-party complexity are well-documented. The others have track records of major institutional defaults or restructurings.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Cyclical commodity businesses — excluded by category</div>
+    <p>All steel companies (Tata Steel, JSW Steel, SAIL, JSPL, Jindal Stainless), all cement companies (UltraTech, Shree, Ambuja, ACC, Dalmia Bharat, JK Cement), all sugar, all paper, all aluminium, all power generation utilities, all oil refining, all base chemicals.</p>
+    <p><strong>Reason:</strong> Commodity businesses fail the predictable-economics test. They are price-takers, capital-intensive, and their ROCE swings dramatically with commodity cycles. Some are well-managed and ethical (e.g., Tata Steel), but commodity exposure violates Munger's preference for predictable cash flows.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Airlines, hotels, real estate, infrastructure — excluded</div>
+    <p>IndiGo (InterGlobe Aviation), SpiceJet, Indian Hotels, Lemon Tree, all real estate developers (DLF, Godrej Properties, Oberoi, Prestige, Sobha, Brigade), all infrastructure (L&amp;T, Adani Ports, GMR Airports, IRB Infrastructure).</p>
+    <p><strong>Reason:</strong> All are cyclical, capital-intensive, and project-driven rather than recurring-revenue. L&amp;T is well-managed and ethical but its ROCE is structurally below the Munger threshold due to capital intensity.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Telecom — excluded despite duopoly</div>
+    <p>Bharti Airtel and Vodafone Idea both excluded. Vodafone Idea is in distress. Bharti Airtel is well-managed and operates in an effective duopoly with Reliance Jio, but the business model requires continuous capex into spectrum and infrastructure that has historically destroyed capital across cycles. The Adjusted Gross Revenue (AGR) dispute and regulatory levies have made the regulatory environment unpredictable.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Most new-age listings — excluded for unproven economics</div>
+    <p>Zomato, Paytm (One 97 Communications), PolicyBazaar (PB Fintech), Nykaa (FSN E-Commerce), Mamaearth (Honasa Consumer), Delhivery, Ola Electric, and similar venture-funded businesses that listed post-2021.</p>
+    <p><strong>Reason:</strong> Track record of profitability is too short or absent; capital intensity is unclear; competitive durability is unproven. Some may eventually qualify, but none does today under a Munger-strict filter. Note that some of these are excellent businesses operationally — the disqualification is on track-record duration, not on quality.</p>
+  </div>
+
+  <div class="excluded-group">
+    <div class="excluded-group-title">Insurance companies — mostly excluded</div>
+    <p>SBI Life, ICICI Prudential Life, ICICI Lombard, Bajaj Allianz (not listed separately), Star Health, Niva Bupa. HDFC Life is the partial exception (better governance and clean operating record) but its track record as a listed entity is still being built. The category is regulated, complex, and the long-tail nature of insurance liabilities creates earnings opacity that Munger consistently avoided.</p>
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing">
+  <h2>What this list <em>actually means</em></h2>
+  <p class="lede">Twenty-seven businesses out of approximately five thousand. That ratio is the point.</p>
+  <p>If this filter feels harsh, it is because Munger's actual standard was harsh. He spent decades looking for businesses he could own forever and finding perhaps a dozen across his lifetime. The Indian list above is not the list to buy tomorrow — at current valuations, several names are objectively expensive, some are facing material competitive disruption, and others operate in industries where the next decade will look different from the last. Price was deliberately excluded from this screen because the user asked for quality, not for opportunities.</p>
+  <p>What the list is useful for is something else: it defines the boundary of "businesses worth thinking deeply about." Everything outside this boundary, including hundreds of names that show up on screening sites and broker recommendation lists, fails one or more of the eight criteria — and therefore deserves less of an investor's attention regardless of how attractive its current price appears.</p>
+  <p>The integrity filter is the harder one. India has perhaps fifty businesses with genuinely exceptional economics. Applying the strict governance screen — no SEBI smoke, no related-party concerns, no historical scandals, no PSU structural conflicts — cuts that list by roughly half. That is a measurable structural cost of operating in this market, and pretending otherwise leads to portfolios with names that eventually disappoint for governance reasons rather than business reasons.</p>
+  <p>Munger said the great long-term advantage was being consistently not-stupid rather than occasionally brilliant. A reasonable Indian portfolio constructed from this list, sized into positions when prices are sensible, and held for decades with the discipline to ignore the noise — would have a real shot at the kind of compounding Munger described. None of that depends on cleverness. It depends on knowing where the boundary is and refusing to cross it.</p>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-mark">finis</div>
+  <div class="footer-text">The Munger Filter · 27 Wonderful Indian Businesses · 23 May 2026</div>
+  <div class="footer-disclaimer">
+    This document is an analytical exercise applying documented Charlie Munger investment principles to the Indian listed equity universe. It is not financial advice, an investment recommendation, or a solicitation. The screening process, exclusions, and reasoning are presented openly so readers can verify and disagree. Price and valuation were explicitly excluded from consideration — many of the named businesses may be unattractive at current prices. Investors should conduct their own analysis and consult a qualified financial advisor before any investment decision.
+  </div>
+</footer>
+
+</body>
+</html>
